@@ -47,8 +47,8 @@ defmodule Elementary.AppcenterDashboard.MixProject do
       {:plug_cowboy, "~> 2.0"},
       {:telemetry_metrics, "~> 0.4"},
       {:telemetry_poller, "~> 0.4"},
-      {:ueberauth_github, "~> 0.8.1"},
-      {:ueberauth, "~> 0.11.0"}
+      {:ueberauth_github, "~> 0.9.0"},
+      {:ueberauth, "~> 0.12.0"}
     ]
   end
 
